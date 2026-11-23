@@ -1,0 +1,739 @@
+{
+  "batch_count": 80,
+  "batch_size": 100,
+  "batches": [
+    {
+      "batch_id": "45158800914-1-b0001",
+      "candidate_count": 100,
+      "first_candidate_index": 0,
+      "last_candidate_index": 99,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0001.jsonl",
+      "sha256": "5f39544517a6559c7f8dd51b1e9c8e834fa05b06116a1540aa17c2394bbdb804",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0002",
+      "candidate_count": 100,
+      "first_candidate_index": 100,
+      "last_candidate_index": 199,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0002.jsonl",
+      "sha256": "4692c71c6718e87b6f3b19404fd15bb46214ff53bb5846caa63a22fda1f5cba4",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0003",
+      "candidate_count": 100,
+      "first_candidate_index": 200,
+      "last_candidate_index": 299,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0003.jsonl",
+      "sha256": "257021b7f2185da727d2e96254bd7c95f5359c40431c9c594e3683acc024f66c",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0004",
+      "candidate_count": 100,
+      "first_candidate_index": 300,
+      "last_candidate_index": 399,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0004.jsonl",
+      "sha256": "63925a6949ff8bcda83884d1be245083b5f176e090cf3c102bd713da9ac81e45",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0005",
+      "candidate_count": 100,
+      "first_candidate_index": 400,
+      "last_candidate_index": 499,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0005.jsonl",
+      "sha256": "229cbeea11871883f9b300062d336513444f596e85cfb10a374acfe997539e9e",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0006",
+      "candidate_count": 100,
+      "first_candidate_index": 500,
+      "last_candidate_index": 599,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0006.jsonl",
+      "sha256": "89e98eb316c6282a0ec4331fefef950fd0fdb658d418bfc3ef41074190fd0001",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0007",
+      "candidate_count": 100,
+      "first_candidate_index": 600,
+      "last_candidate_index": 699,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0007.jsonl",
+      "sha256": "a9469ccc6e1069de092e4e90d32a3e87b645ff1a9dfd5de36a23e9ca8d951478",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0008",
+      "candidate_count": 100,
+      "first_candidate_index": 700,
+      "last_candidate_index": 799,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0008.jsonl",
+      "sha256": "1140c21cf0a6e4e8368c1ea1dbae26837c7898141b688b9f5c3782d646ba2d5c",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0009",
+      "candidate_count": 100,
+      "first_candidate_index": 800,
+      "last_candidate_index": 899,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0009.jsonl",
+      "sha256": "1e3741b538cc0042585c699c4852dcfb815cc8ecb768758a2e6c9f3e306550c4",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0010",
+      "candidate_count": 100,
+      "first_candidate_index": 900,
+      "last_candidate_index": 999,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0010.jsonl",
+      "sha256": "65694a594ca3ae3e678d400339646e910cb81cbe4d0b78d90308ae0555726a7d",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0011",
+      "candidate_count": 100,
+      "first_candidate_index": 1000,
+      "last_candidate_index": 1099,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0011.jsonl",
+      "sha256": "e5587ec912917651dedcf68908ec8d62a11d4a825b05ed4b9478752c9fa294cb",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0012",
+      "candidate_count": 100,
+      "first_candidate_index": 1100,
+      "last_candidate_index": 1199,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0012.jsonl",
+      "sha256": "36f3d2fdf5379394efaecce91b52dac5943cc70bb7627b9a73a6d906ac69c1bd",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0013",
+      "candidate_count": 100,
+      "first_candidate_index": 1200,
+      "last_candidate_index": 1299,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0013.jsonl",
+      "sha256": "8f28556b5bdbbcebe279426f0cd3548e593f0d07e7538c1b7ec359b3cc064bfa",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0014",
+      "candidate_count": 100,
+      "first_candidate_index": 1300,
+      "last_candidate_index": 1399,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0014.jsonl",
+      "sha256": "7c4c1d069392136e6c9581158b38df9e85bf2f16003f319402e3e77c29347a63",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0015",
+      "candidate_count": 100,
+      "first_candidate_index": 1400,
+      "last_candidate_index": 1499,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0015.jsonl",
+      "sha256": "eed57900415ed941a307b6f530a775431efaa6a05c3603e2a9fff5fb476f60b3",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0016",
+      "candidate_count": 100,
+      "first_candidate_index": 1500,
+      "last_candidate_index": 1599,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0016.jsonl",
+      "sha256": "fd2aa09328dec0f492110060c68db0b5ae627f6e262eee8b7153f28ce98c1b2b",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0017",
+      "candidate_count": 100,
+      "first_candidate_index": 1600,
+      "last_candidate_index": 1699,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0017.jsonl",
+      "sha256": "f131a8c6df54b96f1769b4aa5aff41a64db58767f2fb88a9925e2dc6c7e1ea88",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0018",
+      "candidate_count": 100,
+      "first_candidate_index": 1700,
+      "last_candidate_index": 1799,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0018.jsonl",
+      "sha256": "4e58039531488a45b7fb75466c7d381215cd60a8cd92094b7759299405641973",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0019",
+      "candidate_count": 100,
+      "first_candidate_index": 1800,
+      "last_candidate_index": 1899,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0019.jsonl",
+      "sha256": "70e30babd7e6f42f5e372cf4b1277f11f37d3f11a6408b3dce05033fcb32a725",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0020",
+      "candidate_count": 100,
+      "first_candidate_index": 1900,
+      "last_candidate_index": 1999,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0020.jsonl",
+      "sha256": "b9ce3eda74c243191f64f1363af5930cc7afa446513c59df2ac1c818a4186fbe",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0021",
+      "candidate_count": 100,
+      "first_candidate_index": 2000,
+      "last_candidate_index": 2099,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0021.jsonl",
+      "sha256": "d3fd3367f6830af96a9650904b0c38f19087810c2f2efb4198620697ef29da3d",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0022",
+      "candidate_count": 100,
+      "first_candidate_index": 2100,
+      "last_candidate_index": 2199,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0022.jsonl",
+      "sha256": "81c5b12994b9aa30e29eb6ab9bff57a186e9a10742d23993f77356ddf248b23b",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0023",
+      "candidate_count": 100,
+      "first_candidate_index": 2200,
+      "last_candidate_index": 2299,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0023.jsonl",
+      "sha256": "4c1411722d59340cd29b16635ea572401b439f3f64f618ce981dd36a0bc89a60",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0024",
+      "candidate_count": 100,
+      "first_candidate_index": 2300,
+      "last_candidate_index": 2399,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0024.jsonl",
+      "sha256": "d5b409af536fd11c08ef25c04d8ecf549b34a725c249481cda4b612a2ffe4dc9",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0025",
+      "candidate_count": 100,
+      "first_candidate_index": 2400,
+      "last_candidate_index": 2499,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0025.jsonl",
+      "sha256": "2b9d25de171f78e3027708208d2d9c964d5d2128ec83a58bddf739892dcb3fb1",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0026",
+      "candidate_count": 100,
+      "first_candidate_index": 2500,
+      "last_candidate_index": 2599,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0026.jsonl",
+      "sha256": "aadc18ce3888c20ed2849855f6bb2166a7d699a6aaff7510189e6aee8fa08d43",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0027",
+      "candidate_count": 100,
+      "first_candidate_index": 2600,
+      "last_candidate_index": 2699,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0027.jsonl",
+      "sha256": "88e02b8b80a90ccc5a6e94aee0aa83e86afd531f0816e6efabe089782a3f0e15",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0028",
+      "candidate_count": 100,
+      "first_candidate_index": 2700,
+      "last_candidate_index": 2799,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0028.jsonl",
+      "sha256": "69f24e11235c2cb1cbd3bf2055e2c69548da79c2a898d25cdca4424b0c9229c0",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0029",
+      "candidate_count": 100,
+      "first_candidate_index": 2800,
+      "last_candidate_index": 2899,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0029.jsonl",
+      "sha256": "b005d8d4187a917512be0d0ee39c951d550e8b887ff3a727c84c0eb27835165f",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0030",
+      "candidate_count": 100,
+      "first_candidate_index": 2900,
+      "last_candidate_index": 2999,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0030.jsonl",
+      "sha256": "baf26d64b7dc9081cc43326163e9f409700307bfb4e0a54c6b31e82348f4e9c2",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0031",
+      "candidate_count": 100,
+      "first_candidate_index": 3000,
+      "last_candidate_index": 3099,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0031.jsonl",
+      "sha256": "3320267228817d61e544e28e1e7db91b62914cf31b3dd0fd33bcc5b134bdcb74",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0032",
+      "candidate_count": 100,
+      "first_candidate_index": 3100,
+      "last_candidate_index": 3199,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0032.jsonl",
+      "sha256": "242b3d40c03babbbf1dc39343167e24ca3d3284eebddd659945355b07975c7e5",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0033",
+      "candidate_count": 100,
+      "first_candidate_index": 3200,
+      "last_candidate_index": 3299,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0033.jsonl",
+      "sha256": "b42b34992da33afe30790c6ce0cc76563a9ab95ac68854dd21a370ead0aa78c8",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0034",
+      "candidate_count": 100,
+      "first_candidate_index": 3300,
+      "last_candidate_index": 3399,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0034.jsonl",
+      "sha256": "68a2aea2681fb01718b49c4a405cd661f7e0a9371e3a67cf03c6f9721c033794",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0035",
+      "candidate_count": 100,
+      "first_candidate_index": 3400,
+      "last_candidate_index": 3499,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0035.jsonl",
+      "sha256": "a16e7037bf56cd0d4f47455300fc0577221a08c0f6e730ac0cdde853a1f60600",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0036",
+      "candidate_count": 100,
+      "first_candidate_index": 3500,
+      "last_candidate_index": 3599,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0036.jsonl",
+      "sha256": "15eaf83833091b85118c93e33bbe35528949507b9ae83f803fe784be5e546b94",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0037",
+      "candidate_count": 100,
+      "first_candidate_index": 3600,
+      "last_candidate_index": 3699,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0037.jsonl",
+      "sha256": "10fa9572ed05a586783ad57696409241c36074b7825c1659a4fb83bb2b479241",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0038",
+      "candidate_count": 100,
+      "first_candidate_index": 3700,
+      "last_candidate_index": 3799,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0038.jsonl",
+      "sha256": "08166b503bec9fc23355d2e217f9945dee165688159616a62951bd27edad0ceb",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0039",
+      "candidate_count": 100,
+      "first_candidate_index": 3800,
+      "last_candidate_index": 3899,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0039.jsonl",
+      "sha256": "f8593c4cf0ff7d0d75f3229d78f998abc53296ef5d93a0438c0d8a374bff37a1",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0040",
+      "candidate_count": 100,
+      "first_candidate_index": 3900,
+      "last_candidate_index": 3999,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0040.jsonl",
+      "sha256": "f438aae0f5639748f7f3ea1d18807fef6c900e24f157a03bc346c934a024b527",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0041",
+      "candidate_count": 100,
+      "first_candidate_index": 4000,
+      "last_candidate_index": 4099,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0041.jsonl",
+      "sha256": "531763e4ba340461cad2665548a9229eae148d2edd667cfd4bb0b38f2893ada3",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0042",
+      "candidate_count": 100,
+      "first_candidate_index": 4100,
+      "last_candidate_index": 4199,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0042.jsonl",
+      "sha256": "608fd8e3f62ac27c43a44c458dea6c057e007a8136a1466bb5405b1f3b8f2cb6",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0043",
+      "candidate_count": 100,
+      "first_candidate_index": 4200,
+      "last_candidate_index": 4299,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0043.jsonl",
+      "sha256": "ffbdd7709c5ffc37513428cd3ee987b0c14bc32e8c1235e6c979ffb5f708cb4f",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0044",
+      "candidate_count": 100,
+      "first_candidate_index": 4300,
+      "last_candidate_index": 4399,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0044.jsonl",
+      "sha256": "2b102dfc39afae96f1d31323e4e8d2de79d1a5e0b957fbc0b25c016cdd7f1300",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0045",
+      "candidate_count": 100,
+      "first_candidate_index": 4400,
+      "last_candidate_index": 4499,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0045.jsonl",
+      "sha256": "f21a2f5ab57ad4769bb7fd4ccaa471712b61e3e5211a16b996ee43f2670fdd1e",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0046",
+      "candidate_count": 100,
+      "first_candidate_index": 4500,
+      "last_candidate_index": 4599,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0046.jsonl",
+      "sha256": "537bd9c0045e4ffd22bcf0731b1f4783a4760c1968b92e9fcc57557571e9ddd5",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0047",
+      "candidate_count": 100,
+      "first_candidate_index": 4600,
+      "last_candidate_index": 4699,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0047.jsonl",
+      "sha256": "34bc1cc0f5b278a6987c834a3cb998263e3578cebb9a4d893963bd702ed6c7cf",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0048",
+      "candidate_count": 100,
+      "first_candidate_index": 4700,
+      "last_candidate_index": 4799,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0048.jsonl",
+      "sha256": "582843e7c388d273eff74c77ddd0f75f2c716a95c7ebb4c76cf076a8975b2d88",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0049",
+      "candidate_count": 100,
+      "first_candidate_index": 4800,
+      "last_candidate_index": 4899,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0049.jsonl",
+      "sha256": "8fff03685cf396398e55ef88936c5e9656251004a61d2977172f7ee58fc0c824",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0050",
+      "candidate_count": 100,
+      "first_candidate_index": 4900,
+      "last_candidate_index": 4999,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0050.jsonl",
+      "sha256": "b4d439e91ea62b33d5323eae4d546df30e95cb1a27f27badf54b45059177bca6",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0051",
+      "candidate_count": 100,
+      "first_candidate_index": 5000,
+      "last_candidate_index": 5099,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0051.jsonl",
+      "sha256": "0c2514d0b38640a4d7517fc124418321e4e2079b9fd45789db45c22257c18b00",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0052",
+      "candidate_count": 100,
+      "first_candidate_index": 5100,
+      "last_candidate_index": 5199,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0052.jsonl",
+      "sha256": "4fed6ee40861f4af4d0cd9548b5657515cee902d3ef0a955bcebd21292a0c0da",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0053",
+      "candidate_count": 100,
+      "first_candidate_index": 5200,
+      "last_candidate_index": 5299,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0053.jsonl",
+      "sha256": "61815ec6e76505aa7a521b6a341d948849b3bdff943f70f999a93da446ff1d6f",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0054",
+      "candidate_count": 100,
+      "first_candidate_index": 5300,
+      "last_candidate_index": 5399,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0054.jsonl",
+      "sha256": "314a2660e760aaa444ef01d3b873b793fc99baf4baa117e39c393cf5b5182160",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0055",
+      "candidate_count": 100,
+      "first_candidate_index": 5400,
+      "last_candidate_index": 5499,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0055.jsonl",
+      "sha256": "6634a80edcdf87be0534e84ea51c6e2819b3dd21def30f2ba78bbb9ab62e684a",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0056",
+      "candidate_count": 100,
+      "first_candidate_index": 5500,
+      "last_candidate_index": 5599,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0056.jsonl",
+      "sha256": "18c602ed7f3864272fb2971304b32399c3f578f1327758a0688812036d7ad91f",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0057",
+      "candidate_count": 100,
+      "first_candidate_index": 5600,
+      "last_candidate_index": 5699,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0057.jsonl",
+      "sha256": "f909bf823305d2ba809e428128d9520333d1b1515de8020b6573f00e446faee4",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0058",
+      "candidate_count": 100,
+      "first_candidate_index": 5700,
+      "last_candidate_index": 5799,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0058.jsonl",
+      "sha256": "00a601d79f0a19e4e88b46bb1166eedaa93e23208887826e33821470b5a40f55",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0059",
+      "candidate_count": 100,
+      "first_candidate_index": 5800,
+      "last_candidate_index": 5899,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0059.jsonl",
+      "sha256": "6e40d46c009590ebc99d7fca2cad499d7da6d817bacebe9e370b225480c96e59",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0060",
+      "candidate_count": 100,
+      "first_candidate_index": 5900,
+      "last_candidate_index": 5999,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0060.jsonl",
+      "sha256": "d47f91f6bddebe452f8dfcec12b1d6f3987c2e958b5bc20d5510867fc9a68ab4",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0061",
+      "candidate_count": 100,
+      "first_candidate_index": 6000,
+      "last_candidate_index": 6099,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0061.jsonl",
+      "sha256": "a06c859b2cfc44536a5edf76b6fc361f5a2d8985ea2d24be1f7f4423a68730a8",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0062",
+      "candidate_count": 100,
+      "first_candidate_index": 6100,
+      "last_candidate_index": 6199,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0062.jsonl",
+      "sha256": "03866d236076a096d4406ad2de55457a6a27143213e3444f62fcc786d695c849",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0063",
+      "candidate_count": 100,
+      "first_candidate_index": 6200,
+      "last_candidate_index": 6299,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0063.jsonl",
+      "sha256": "a857a34ca41f547e83109cb0839edfdc0e77b649369647fe43251aec7f466e47",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0064",
+      "candidate_count": 100,
+      "first_candidate_index": 6300,
+      "last_candidate_index": 6399,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0064.jsonl",
+      "sha256": "880edacf2a1efc6e00e8679fcd85683a87c40ee56a31f5a186db8722df211052",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0065",
+      "candidate_count": 100,
+      "first_candidate_index": 6400,
+      "last_candidate_index": 6499,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0065.jsonl",
+      "sha256": "90c0b22f20241a18d401eb8a9409460ecfe28fb44067b61e0c8316819f21a213",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0066",
+      "candidate_count": 100,
+      "first_candidate_index": 6500,
+      "last_candidate_index": 6599,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0066.jsonl",
+      "sha256": "5c10986701d64231f4f2751e7a6a1b2f4e075dacb21e8925b624670f975b3406",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0067",
+      "candidate_count": 100,
+      "first_candidate_index": 6600,
+      "last_candidate_index": 6699,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0067.jsonl",
+      "sha256": "929a3e6158039cb2c20e75582b52e4cf5b8de87ce0d68081ae288210859749db",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0068",
+      "candidate_count": 100,
+      "first_candidate_index": 6700,
+      "last_candidate_index": 6799,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0068.jsonl",
+      "sha256": "bbf18a4e04077a8608864cb8c97b3c5a8984b8929340da535266beb95c6d1710",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0069",
+      "candidate_count": 100,
+      "first_candidate_index": 6800,
+      "last_candidate_index": 6899,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0069.jsonl",
+      "sha256": "e10d347f40388b2e3daabfb2bc0f438298277759b63b9dd32e7c82f1f6671e55",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0070",
+      "candidate_count": 100,
+      "first_candidate_index": 6900,
+      "last_candidate_index": 6999,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0070.jsonl",
+      "sha256": "a5898839fc938f26aed5f7f6c10e9e204fc6d223d82e69450f0d6fa4bf02cf09",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0071",
+      "candidate_count": 100,
+      "first_candidate_index": 7000,
+      "last_candidate_index": 7099,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0071.jsonl",
+      "sha256": "5dbec6a8c78a71250a914b893b8139cffb53c2065095caf817817f28234d26ae",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0072",
+      "candidate_count": 100,
+      "first_candidate_index": 7100,
+      "last_candidate_index": 7199,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0072.jsonl",
+      "sha256": "6a3506b05d1ee480a15ff7ae15cb123b59e5dce14d11b5f705d9a9771a6b4d56",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0073",
+      "candidate_count": 100,
+      "first_candidate_index": 7200,
+      "last_candidate_index": 7299,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0073.jsonl",
+      "sha256": "59700a899d128d9dda2784d25f32ae625b1195745f2840f7017acd5605e4d44b",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0074",
+      "candidate_count": 100,
+      "first_candidate_index": 7300,
+      "last_candidate_index": 7399,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0074.jsonl",
+      "sha256": "053b441eabdc178be1635dfbb9735bc1aff3ed3244d98377f664fe6309d48257",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0075",
+      "candidate_count": 100,
+      "first_candidate_index": 7400,
+      "last_candidate_index": 7499,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0075.jsonl",
+      "sha256": "af5d8164dff37fef90bda513370d1ce6b7c6aebe5f7ff35bea3153f75b9d2b4c",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0076",
+      "candidate_count": 100,
+      "first_candidate_index": 7500,
+      "last_candidate_index": 7599,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0076.jsonl",
+      "sha256": "d872754791712585fd6ff1b6767c84f56e62ee13f3b9faacfb5ef87e2f36c359",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0077",
+      "candidate_count": 100,
+      "first_candidate_index": 7600,
+      "last_candidate_index": 7699,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0077.jsonl",
+      "sha256": "9a0a91df4620f5e567abfd129df1493088caa8f240b8afb00e4acf6ac701d182",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0078",
+      "candidate_count": 100,
+      "first_candidate_index": 7700,
+      "last_candidate_index": 7799,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0078.jsonl",
+      "sha256": "ef23866cd873a6383be7b0e7bf2e48febbbca9dc4d705c95a38bbc2d4090219b",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0079",
+      "candidate_count": 100,
+      "first_candidate_index": 7800,
+      "last_candidate_index": 7899,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0079.jsonl",
+      "sha256": "dd1417a6f71691b9e677a101e7065c8c01d7266e4aac59c3a1bb83843df0daaa",
+      "status": "pending"
+    },
+    {
+      "batch_id": "45158800914-1-b0080",
+      "candidate_count": 45,
+      "first_candidate_index": 7900,
+      "last_candidate_index": 7944,
+      "path": "research_runs/audit-batches/45158800914-1/batch-0080.jsonl",
+      "sha256": "5d4434763af087bcd71fd42803405cee6c125570e8af04d37a3b8ef29d9a102d",
+      "status": "pending"
+    }
+  ],
+  "candidate_count": 7945,
+  "record_type": "resumable_discovery_candidate_batch_manifest",
+  "run_id": "45158800914-1",
+  "safety": {
+    "candidate_code_executed": false,
+    "source_audit_completed": false,
+    "wallet_or_transaction_access": false
+  },
+  "schema_version": "1.0",
+  "source_report_path": "research_runs/mission/2026-11-23/discovery-45158800914-1.json",
+  "source_report_sha256": "b9187a70da5646271516d2b75f192e37629c4c6789dca218bdb99c8ec77bddbc",
+  "status": "candidate_metadata_imported_audit_pending",
+  "taxonomy_version": "1.0.0"
+}
